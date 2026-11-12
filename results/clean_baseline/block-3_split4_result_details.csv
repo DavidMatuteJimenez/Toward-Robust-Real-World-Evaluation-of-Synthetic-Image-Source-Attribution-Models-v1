@@ -1,0 +1,4 @@
+0,	wukong,	stable_diffusion_v_1_4,	0.9654,	78.85
+1,	stable_diffusion_v_1_5,	stable_diffusion_v_1_4,	0.9894,	65.75
+2,	VQDM,	real,	0.9496,	84.77
+3,	Midjourney,	real,	0.9305,	89.41

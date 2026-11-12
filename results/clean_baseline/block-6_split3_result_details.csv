@@ -1,0 +1,4 @@
+0,	wukong,	stable_diffusion_v_1_4,	0.8162,	73.66
+1,	stable_diffusion_v_1_5,	stable_diffusion_v_1_4,	0.9284,	53.68
+2,	Midjourney,	stable_diffusion_v_1_4,	0.7612,	81.69
+3,	glide,	ADM,	0.7357,	85.21

@@ -1,0 +1,4 @@
+0,	wukong,	stable_diffusion_v_1_4,	0.8505,	79.82
+1,	stable_diffusion_v_1_5,	stable_diffusion_v_1_4,	0.9119,	70.67
+2,	BigGAN,	VQDM,	0.837,	81.23
+3,	glide,	VQDM,	0.7522,	89.59

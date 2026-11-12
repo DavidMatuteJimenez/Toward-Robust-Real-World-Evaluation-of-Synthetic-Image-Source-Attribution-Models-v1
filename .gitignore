@@ -16,3 +16,7 @@ baseline_run1/
 *.pt
 *.pth
 *.safetensors
+
+# Allow research results to be tracked
+!results/clean_baseline/*.csv
+!results/unknown_generator_analysis/*.csv

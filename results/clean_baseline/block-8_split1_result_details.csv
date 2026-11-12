@@ -1,0 +1,4 @@
+0,	stable_diffusion_v_1_5,	stable_diffusion_v_1_4,	0.8648,	74.34
+1,	BigGAN,	VQDM,	0.9394,	55.58
+2,	ADM,	VQDM,	0.8695,	70.98
+3,	glide,	VQDM,	0.8822,	67.95
