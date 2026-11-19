@@ -1,0 +1,14 @@
+# Phase 3 transformation pilot: extension to the proven Phase 2 GenImage setup.
+# These settings extend Phase 2 with cropping, blur, and noise.
+phase2_source_config: ../phase2/configs/default.yaml
+output_dir: ../data/phase3_robustness
+seed: 42
+conditions:
+  - {id: crop_remove10_center, type: crop, area_removed: 0.10, placement: center}
+  - {id: crop_remove20_center, type: crop, area_removed: 0.20, placement: center}
+  - {id: crop_remove20_offset, type: crop, area_removed: 0.20, placement: seeded_offset}
+  - {id: crop_remove30_center, type: crop, area_removed: 0.30, placement: center}
+  - {id: crop_remove50_center, type: crop, area_removed: 0.50, placement: center}
+  - {id: blur_radius1, type: blur, radius: 1.0}
+  - {id: blur_radius2, type: blur, radius: 2.0}
+  - {id: noise_var001, type: noise, variance: 0.01}

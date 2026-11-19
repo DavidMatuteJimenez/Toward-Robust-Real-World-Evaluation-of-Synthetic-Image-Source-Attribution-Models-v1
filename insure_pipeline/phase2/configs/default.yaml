@@ -1,0 +1,45 @@
+# INSuRE pilot transformation plan (10 conditions).
+# Dataset images live on the DGX lab's shared storage; none are bundled here.
+input_dir: ../data/original
+output_dir: ../data/phase2_perturbations
+seed: 42
+
+# Sample provenance is recorded relative to the GenImage dataset root.
+samples:
+  240_adm_191.PNG:
+    generator: ADM
+    dataset_split: train/ai
+    original_dataset_path: ADM/train/ai/240_adm_191.PNG
+  609_biggan_00187.png:
+    generator: BigGAN
+    dataset_split: train/ai
+    original_dataset_path: BigGAN/train/ai/609_biggan_00187.png
+  GLIDE_1000_200_01_173_glide_00079.png:
+    generator: GLIDE
+    dataset_split: train/ai
+    original_dataset_path: glide/train/ai/GLIDE_1000_200_01_173_glide_00079.png
+
+conditions:
+  - id: jpeg_q90
+    steps: [{type: jpeg, quality: 90}]
+  - id: jpeg_q70
+    steps: [{type: jpeg, quality: 70}]
+  - id: jpeg_q50
+    steps: [{type: jpeg, quality: 50}]
+  - id: resize_075
+    steps: [{type: resize, factor: 0.75}]
+  - id: resize_050
+    steps: [{type: resize, factor: 0.50}]
+  - id: resize_025
+    steps: [{type: resize, factor: 0.25}]
+  - id: sharpen_15
+    steps: [{type: sharpen, factor: 1.5}]
+  - id: sharpen_25
+    steps: [{type: sharpen, factor: 2.5}]
+  - id: screenshot_mobile
+    steps: [{type: screenshot, template: mobile}]
+  - id: chain_resize050_jpeg70_jpeg70
+    steps:
+      - {type: resize, factor: 0.50}
+      - {type: jpeg, quality: 70}
+      - {type: jpeg, quality: 70}

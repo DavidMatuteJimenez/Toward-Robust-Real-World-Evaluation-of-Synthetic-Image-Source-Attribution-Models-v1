@@ -1,0 +1,15 @@
+# Generated experiments and runtime environments
+/data/
+**/.venv/
+**/.venv_tm/
+**/__pycache__/
+*.pyc
+*.log
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.npz
+phase4/*_predictions.csv
+phase4/*_summary.csv
+phase4/*_metadata.json
