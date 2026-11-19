@@ -1,0 +1,14 @@
+Source dataset: GenImage
+https://github.com/GenImage-Dataset/GenImage
+
+Original dataset license: CC BY-NC-SA 4.0
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+The original samples are from GenImage. The modified images
+were created for noncommercial university research using
+image transformations, including compression, resizing,
+cropping, blur, noise, and watermarking.
+
+Original dataset credit: Zhu et al., GenImage.
+These images and derivatives remain subject to the
+applicable source dataset licensing conditions.

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="95" y="38" font-size="22" font-family="Arial" fill="#1E293B" font-weight="bold">TrustMark Q — exact payload recovery after cropping</text>
+<text x="95" y="59" font-size="12" font-family="Arial" fill="#64748B">Observed pilot measurements · WAVES-inspired · not WAVES normalized quality score</text>
+<line x1="95" y1="460.0" x2="845" y2="460.0" stroke="#E2E8F0"/>
+<text x="83" y="465.0" text-anchor="end" font-family="Arial" font-size="12" fill="#475569">0%</text>
+<line x1="95" y1="383.0" x2="845" y2="383.0" stroke="#E2E8F0"/>
+<text x="83" y="388.0" text-anchor="end" font-family="Arial" font-size="12" fill="#475569">20%</text>
+<line x1="95" y1="306.0" x2="845" y2="306.0" stroke="#E2E8F0"/>
+<text x="83" y="311.0" text-anchor="end" font-family="Arial" font-size="12" fill="#475569">40%</text>
+<line x1="95" y1="229.0" x2="845" y2="229.0" stroke="#E2E8F0"/>
+<text x="83" y="234.0" text-anchor="end" font-family="Arial" font-size="12" fill="#475569">60%</text>
+<line x1="95" y1="152.0" x2="845" y2="152.0" stroke="#E2E8F0"/>
+<text x="83" y="157.0" text-anchor="end" font-family="Arial" font-size="12" fill="#475569">80%</text>
+<line x1="95" y1="75.0" x2="845" y2="75.0" stroke="#E2E8F0"/>
+<text x="83" y="80.0" text-anchor="end" font-family="Arial" font-size="12" fill="#475569">100%</text>
+<line x1="95.0" y1="75" x2="95.0" y2="460" stroke="#F1F5F9"/>
+<text x="95.0" y="486" text-anchor="middle" font-family="Arial" font-size="12" fill="#475569">0</text>
+<line x1="231.4" y1="75" x2="231.4" y2="460" stroke="#F1F5F9"/>
+<text x="231.4" y="486" text-anchor="middle" font-family="Arial" font-size="12" fill="#475569">10</text>
+<line x1="367.7" y1="75" x2="367.7" y2="460" stroke="#F1F5F9"/>
+<text x="367.7" y="486" text-anchor="middle" font-family="Arial" font-size="12" fill="#475569">20</text>
+<line x1="504.1" y1="75" x2="504.1" y2="460" stroke="#F1F5F9"/>
+<text x="504.1" y="486" text-anchor="middle" font-family="Arial" font-size="12" fill="#475569">30</text>
+<line x1="640.5" y1="75" x2="640.5" y2="460" stroke="#F1F5F9"/>
+<text x="640.5" y="486" text-anchor="middle" font-family="Arial" font-size="12" fill="#475569">40</text>
+<line x1="776.8" y1="75" x2="776.8" y2="460" stroke="#F1F5F9"/>
+<text x="776.8" y="486" text-anchor="middle" font-family="Arial" font-size="12" fill="#475569">50</text>
+<line x1="95" y1="460" x2="845" y2="460" stroke="#64748B"/>
+<text x="470.0" y="514" text-anchor="middle" font-family="Arial" font-size="15">Actual image area removed (%)</text>
+<text transform="translate(28,267.5) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="15">Exact payload recovery rate (%)</text>
+<polyline points="233.3,75.0 364.3,75.0 499.8,75.0 774.5,460.0" fill="none" stroke="#2563EB" stroke-width="3"/>
+<circle cx="233.3" cy="75.0" r="7" fill="#2563EB" stroke="white" stroke-width="2"/>
+<text x="244.3" y="63.0" font-family="Arial" font-size="12" fill="#1E3A8A">10.1% · 100% (n=3)</text>
+<circle cx="364.3" cy="75.0" r="7" fill="#2563EB" stroke="white" stroke-width="2"/>
+<text x="375.3" y="63.0" font-family="Arial" font-size="12" fill="#1E3A8A">19.7% · 100% (n=3)</text>
+<circle cx="499.8" cy="75.0" r="7" fill="#2563EB" stroke="white" stroke-width="2"/>
+<text x="510.8" y="63.0" font-family="Arial" font-size="12" fill="#1E3A8A">29.7% · 100% (n=3)</text>
+<circle cx="774.5" cy="460.0" r="7" fill="#2563EB" stroke="white" stroke-width="2"/>
+<text x="785.5" y="448.0" font-family="Arial" font-size="12" fill="#1E3A8A">49.8% · 0% (n=3)</text>
+<rect x="361.5" y="69.0" width="12" height="12" fill="#D97706" stroke="white" stroke-width="2"/>
+<text x="379.5" y="90.0" font-family="Arial" font-size="12" fill="#92400E">offset crop · 100% (n=3)</text>
+<text x="95" y="546" font-size="11" font-family="Arial" fill="#64748B">Center crops (blue); offset crop (orange). Results reflect the sample size shown, not generalizable accuracy.</text>
+</svg>
