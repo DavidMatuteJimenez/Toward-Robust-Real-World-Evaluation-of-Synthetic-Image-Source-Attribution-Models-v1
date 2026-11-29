@@ -1,0 +1,11 @@
+condition,split,block,known_images,unknown_images,known_accuracy_percent,unknown_auc_percent,oscr_percent
+jpeg_q90,mean,,15000,12000,74.9867,59.3122,50.8319
+jpeg_q70,mean,,15000,12000,51.668,53.27,34.3572
+jpeg_q50,mean,,15000,12000,42.4093,45.245,24.087
+resize_075,mean,,15000,12000,92.6627,72.1544,69.7162
+resize_050,mean,,15000,12000,70.252,53.7372,40.279
+resize_025,mean,,15000,12000,41.0,47.007,20.197
+sharpen_15,mean,,15000,12000,95.3973,77.6817,76.4651
+sharpen_25,mean,,15000,12000,93.7013,75.0898,73.3983
+screenshot_mobile,mean,,15000,12000,20.6493,46.4915,10.6321
+chain_resize050_jpeg70_jpeg70,mean,,15000,12000,42.3707,49.304,27.08

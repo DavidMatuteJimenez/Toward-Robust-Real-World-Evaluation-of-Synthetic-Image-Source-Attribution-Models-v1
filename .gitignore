@@ -20,3 +20,8 @@ baseline_run1/
 # Allow research results to be tracked
 !results/clean_baseline/*.csv
 !results/unknown_generator_analysis/*.csv
+
+# Image degradation experiment
+!results/image_degradation/*.csv
+image_degradation/*.sbatch
+image_degradation/*.backup

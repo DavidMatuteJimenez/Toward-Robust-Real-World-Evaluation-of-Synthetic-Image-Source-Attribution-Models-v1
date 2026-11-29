@@ -1,0 +1,6 @@
+condition,split,block,known_images,unknown_images,known_accuracy_percent,unknown_auc_percent,oscr_percent
+clean,1,8,15000,12000,86.8333,67.2135,63.4756
+clean,2,7,15000,12000,94.1667,80.3283,78.5241
+clean,3,6,15000,12000,94.0667,73.5613,71.9224
+clean,4,3,15000,12000,98.1067,79.6967,79.3024
+clean,5,3,15000,12000,98.2867,82.2583,81.876
